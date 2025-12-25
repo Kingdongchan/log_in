@@ -66,6 +66,20 @@ while True:
         # 관리자가 맞는지 확인
         if manage_check == manage_password:
             print("확인롼료")
+            
+            manage_input = input("(회원확인)/(회원삭제)/(비밀번호 변경): ")
+            
+            #회원확인
+            if manage_input == "회원확인":
+                print(log_in)
+                
+            elif manage_input == "회원삭제":
+                del_ = input("삭제할 회원의 id: ")
+                for j in range(len(log_in)):
+                    member_log_info = log_in[i]["ID"]
+                        
+                    if del_ == member_log_info:
+                      del  log_in[j]
         else:
             print("다시 입력하시오.")
             
