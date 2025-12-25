@@ -81,7 +81,10 @@ while True:
                         
                     if del_ == member_log_info:
                       del  log_in[j]
-                      
+                      print(f"{log_in[j]} 회원을 제거했습니다.")
+                      break
+                  
+            # 비밀번호 변경
             elif manage_input == "비밀번호 변경":
                 manage_re_password = input("새 비밀번호를 입력하시오: ")
                 
