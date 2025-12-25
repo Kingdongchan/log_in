@@ -1,6 +1,6 @@
 
 log_in = []
-
+manage_password = "1111"
 while True:
     
     # 회원 정보를 담을 공간 생성
@@ -59,3 +59,14 @@ while True:
             else:
                  print("다시 입력바랍니다.")
                  break
+             
+    #관리자 옵션     
+    if user_want == "관리":
+        manage_check = input("비밀번호를 입력하시오: ")
+        # 관리자가 맞는지 확인
+        if manage_check == manage_password:
+            print("확인롼료")
+        else:
+            print("다시 입력하시오.")
+            
+        
