@@ -35,21 +35,27 @@ while True:
             log_in.append({"ID":id, "password":pwd})
                 
     
-    while True:
-        # 로그인을 선택했다면
-        if user_want == "로그인":
-            print("로그인하기(취로를 쓰면 전 화면으로 돌아갑니다.")
-            log_id = input("ID: ")
-            log_pwd = input("password: ")
-            #로그인 상장에 있는 것들을 나열
-            for i in range(len(log_in)):
-                log_in_id = log_in[i]["ID"]
-                log_in_pwd = log_in[i]["password"]
-                #논리곱을 이용해서 아이디와 페스워드가 맞는지 확인
-                if log_in == log_in_id and log_pwd == log_in_pwd:
-                    print("로그인 완료")
-                    break
-                
-                else:
-                    print("다시 입력바랍니다.")
-                    
+
+    # 로그인을 선택했다면
+   
+    elif user_want == "로그인":
+        print("로그인하기(취로를 쓰면 전 화면으로 돌아갑니다.)")
+        log_id = input("ID: ")
+        log_pwd = input("password: ")
+        
+        if log_id == "취소":
+            print("취소합니다.")
+            break
+        
+        #로그인 상장에 있는 것들을 나열
+        for i in range(len(log_in)):
+            log_in_id = log_in[i]["ID"]
+            log_in_pwd = log_in[i]["password"]
+           #논리곱을 이용해서 아이디와 페스워드가 맞는지 확인
+            if log_in == log_in_id and log_pwd == log_in_pwd:
+                print("로그인 완료")
+                break
+         
+            else:
+                 print("다시 입력바랍니다.")
+                 break
