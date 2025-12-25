@@ -52,7 +52,7 @@ while True:
             log_in_id = log_in[i]["ID"]
             log_in_pwd = log_in[i]["password"]
            #논리곱을 이용해서 아이디와 페스워드가 맞는지 확인
-            if log_in == log_in_id and log_pwd == log_in_pwd:
+            if log_id == log_in_id and log_pwd == log_in_pwd:
                 print("로그인 완료")
                 break
          
