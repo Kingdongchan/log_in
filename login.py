@@ -7,7 +7,7 @@ while True:
 
     #회원가입와 로그인 구별하기
     user_want = input("(로그인)/(회원가입)/(종료): ")
-    #종료를원한다면
+    #종료를 선택했다면
     if user_want == "종료":
         print("프로그램을 종료합니다.")
         break
@@ -16,9 +16,14 @@ while True:
     while True:
         if user_want == "회원가입":
             #아이디와 비밀번호 입력하기
+            print("회원가입하기(취소를 쓰면 전 화면으로 돌아갑니다.)")
             id = input("ID: ")
             pwd = input("password: ")
             pwd_2 = input("re_ password: ")
+            
+            if id == "취소":
+                print("취소합니다.")
+                break
             
              # pwd와 pwd_2가 같지 안다면 반복
             if pwd != pwd_2:
@@ -28,4 +33,15 @@ while True:
                 def log_in_infor(id, pwd):
                     log_in.append({"ID":id, "password":pwd})
                 break
-            
+    
+    while True:
+        # 로그인을 선택했다면
+        if user_want == "로그인":
+            log_id = input("ID: ")
+            log_pwd = input("password: ")
+            #로그인 상장에 있는 것들을 나열
+            for i in range(len(log_in)):
+                log_in_id = log_in[i]["ID"]
+                log_in_pwd = log_in[i]["password"]
+                #논리곱을 이용해서 아이디와 페스워드가 맞는지 확인
+                
