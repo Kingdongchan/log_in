@@ -74,14 +74,15 @@ while True:
                 print(log_in)
                 
             elif manage_input == "회원삭제":
+                print(log_in)
                 del_ = input("삭제할 회원의 id: ")
                 
                 for j in range(len(log_in)):
-                    member_log_info = log_in[i]["ID"]
-                        
+                    member_log_info = log_in[j]["ID"]
+                    del_member = log_in[j]
                     if del_ == member_log_info:
-                      del  log_in[j]
-                      print(f"{log_in[j]} 회원을 제거했습니다.")
+                      del  del_member
+                      print("회원을 제거했습니다.")
                       break
                   
             # 비밀번호 변경
