@@ -79,9 +79,9 @@ while True:
                 
                 for j in range(len(log_in)):
                     member_log_info = log_in[j]["ID"]
-                    del_member = log_in[j]
+                    
                     if del_ == member_log_info:
-                      del  del_member
+                      del  log_in[j]
                       print("회원을 제거했습니다.")
                       break
                   
